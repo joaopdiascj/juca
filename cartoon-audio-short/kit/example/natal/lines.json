@@ -1,0 +1,44 @@
+[
+ {
+  "id": "H1",
+  "who": "narr",
+  "pre": 0.15,
+  "text": "Você comemora o nascimento de Jesus no dia 25 de dezembro... mas sabia que a Bíblia não diz que ele nasceu nessa data?"
+ },
+ {
+  "id": "D1",
+  "who": "narr",
+  "pre": 0.0,
+  "text": "Pois é! Os textos bíblicos contam o nascimento de Jesus, mas não informam o dia nem o mês."
+ },
+ {
+  "id": "C1",
+  "who": "narr",
+  "pre": 0.0,
+  "text": "E então, de onde veio o dia 25? A celebração nessa data já aparece em registros da Igreja de Roma no século IV. Mas os historiadores ainda discutem como essa data foi escolhida."
+ },
+ {
+  "id": "E1",
+  "who": "narr",
+  "pre": 0.0,
+  "text": "Uma das explicações envolve cálculos feitos por antigos cristãos. Outra considera a relação com festividades romanas daquele período. Não existe consenso definitivo sobre a origem exata."
+ },
+ {
+  "id": "R1",
+  "who": "narr",
+  "pre": 0.0,
+  "text": "E é por isso que algumas religiões, como as Testemunhas de Jeová, não comemoram o Natal: elas entendem que a Bíblia não determina essa celebração e questionam suas origens."
+ },
+ {
+  "id": "F1",
+  "who": "narr",
+  "pre": 0.0,
+  "text": "Ou seja: 25 de dezembro é uma tradição de celebração... não uma data de nascimento confirmada pela Bíblia!"
+ },
+ {
+  "id": "K1",
+  "who": "kid",
+  "pre": 0.2,
+  "text": "Mas a comemoração está confirmada!"
+ }
+]

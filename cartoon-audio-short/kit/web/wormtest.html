@@ -1,0 +1,11 @@
+<!doctype html><html><body style="margin:0;background:#3a8ac0"><canvas id="c" width="1800" height="2000"></canvas>
+<script type="module">
+import { drawWorm } from './worms.js';
+await document.fonts.load('40px "Archivo Black"').catch(()=>{});
+const g = document.getElementById('c').getContext('2d');
+const V = [{c:'A',ex:'determined',sw:1,rear:0.9},{c:'B',ex:'smug',sw:1,rear:0.9},{c:'A',ex:'surprised',anat:1,arm:'pointself',rear:0.8},
+{c:'B',ex:'indignant',eggs:1,dots:1,look:'cam',rear:0.8},{c:'A',ex:'cheer',arm:'cheer',rear:1},{c:'C',ex:'scared',arm:'flail',rear:0.7},
+{c:'A',ex:'argue',arm:'point',rear:0.9},{c:'B',ex:'determined',arm:'fight',rear:0.95,lean:0.6},{c:'A',ex:'shock',look:'cam',rear:0.6,lean:-0.6}];
+V.forEach((P,i)=>{ g.save(); g.translate((i%3)*600,Math.floor(i/3)*660-300); g.scale(1,0.9); drawWorm(g,P); g.restore(); });
+window.DONE=1;
+</script></body></html>

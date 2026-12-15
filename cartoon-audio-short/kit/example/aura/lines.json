@@ -1,0 +1,93 @@
+[
+ {
+  "id": "N1",
+  "who": "narr",
+  "text": "Ele descobriu que dava pra farmar aura... e decidiu virar o homem mais misterioso da cidade.",
+  "dur": 5.0,
+  "pre": 0.2
+ },
+ {
+  "id": "N2",
+  "who": "narr",
+  "text": "Começou treinando o olhar enigmático, a caminhada em câmera lenta e até o silêncio estratégico.",
+  "dur": 5.0,
+  "pre": 0.5
+ },
+ {
+  "id": "P1",
+  "who": "hero",
+  "text": "Nem tudo precisa ser explicado...",
+  "dur": 2.0,
+  "pre": 0.3
+ },
+ {
+  "id": "N3",
+  "who": "narr",
+  "text": "Até que chegou a hora de colocar toda essa aura à prova.",
+  "dur": 2.8,
+  "pre": 1.0
+ },
+ {
+  "id": "P2",
+  "who": "hero",
+  "text": "Você acredita que algumas pessoas nasceram pra ser diferentes?",
+  "dur": 3.0,
+  "pre": 0.4
+ },
+ {
+  "id": "G1",
+  "who": "girl",
+  "text": "Como assim?",
+  "dur": 0.9,
+  "pre": 0.25
+ },
+ {
+  "id": "P3",
+  "who": "hero",
+  "text": "Eu prefiro deixar o mistério falar...",
+  "dur": 2.2,
+  "pre": 0.3
+ },
+ {
+  "id": "G2",
+  "who": "girl",
+  "text": "Que bonitinho! Você gosta de animais?",
+  "dur": 2.0,
+  "pre": 2.4
+ },
+ {
+  "id": "F1",
+  "who": "friend",
+  "text": "Gosto. Ele parecia estar com sede.",
+  "dur": 2.0,
+  "pre": 0.25
+ },
+ {
+  "id": "N4",
+  "who": "narr",
+  "text": "Enquanto um tentava desesperadamente parecer interessante... o outro só estava vivendo normalmente.",
+  "dur": 5.0,
+  "pre": 0.3
+ },
+ {
+  "id": "P4",
+  "who": "hero",
+  "text": "Mas como você conseguiu farmar tanta aura?",
+  "dur": 2.2,
+  "pre": 0.35
+ },
+ {
+  "id": "F2",
+  "who": "friend",
+  "text": "Farmar o quê?",
+  "dur": 0.9,
+  "pre": 0.25
+ },
+ {
+  "id": "N5",
+  "who": "narr",
+  "text": "Tem gente que tem aura... e tem gente que precisa de atualização.",
+  "dur": 3.8,
+  "pre": 2.2
+ }
+]

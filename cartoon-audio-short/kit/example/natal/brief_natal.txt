@@ -1,0 +1,133 @@
+# BRIEFING DE PRODUÇÃO — VÍDEO 2D
+## Jesus nasceu mesmo no dia 25 de dezembro?
+
+**Duração:** 40–45 segundos  
+**Formato:** Vertical 9:16  
+**Plataformas:** TikTok, Instagram Reels e YouTube Shorts  
+**Estética:** Animação 2D cartoon moderna, colorida, expressiva e dinâmica.  
+**Tom:** Curioso, descontraído, levemente irônico e divertido.
+
+### 1. ROTEIRO COMPLETO — NARRAÇÃO
+
+**[0–5s | GANCHO]**
+
+“Você comemora o nascimento de Jesus no dia 25 de dezembro… mas sabia que a Bíblia não diz que ele nasceu nessa data?”
+
+**[5–12s | DESCOBERTA]**
+
+“Pois é! Os textos bíblicos contam o nascimento de Jesus, mas não informam o dia nem o mês.”
+
+**[12–22s | CONTEXTO HISTÓRICO]**
+
+“E então, de onde veio o dia 25? A celebração nessa data já aparece em registros da Igreja de Roma no século IV. Mas os historiadores ainda discutem como essa data foi escolhida.”
+
+**[22–32s | CURIOSIDADE]**
+
+“Uma das explicações envolve cálculos feitos por antigos cristãos. Outra considera a relação com festividades romanas daquele período. Não existe consenso definitivo sobre a origem exata.”
+
+**[32–41s | REVELAÇÃO]**
+
+“E é por isso que algumas religiões, como as Testemunhas de Jeová, não comemoram o Natal: elas entendem que a Bíblia não determina essa celebração e questionam suas origens.”
+
+**[41–45s | FECHAMENTO]**
+
+“Ou seja: 25 de dezembro é uma tradição de celebração… não uma data de nascimento confirmada pela Bíblia!”
+
+### 2. DIREÇÃO DE ANIMAÇÃO — CENA POR CENA
+
+**CENA 1 — O GANCHO (0–5s)**
+
+- Mostrar uma sala decorada para o Natal, com árvore, presentes e luzes piscando.
+- Um personagem animado aparece segurando um presente e sorrindo.
+- A câmera aproxima rapidamente do personagem.
+- Quando o narrador pergunta se Jesus nasceu realmente no dia 25, o personagem congela com uma expressão de surpresa.
+- Inserir um efeito sonoro de suspense.
+
+**CENA 2 — A DESCOBERTA (5–12s)**
+
+- Transição para uma Bíblia aberta sobre uma mesa.
+- A câmera aproxima as páginas.
+- Surge uma lupa procurando a data do nascimento.
+- A lupa percorre as páginas e aparece uma pequena interrogação.
+- O personagem coça a cabeça, confuso.
+
+**CENA 3 — O CONTEXTO HISTÓRICO (12–22s)**
+
+- Transição para uma cidade romana antiga.
+- Mostrar construções históricas, pessoas caminhando e um calendário antigo.
+- O calendário destaca o dia 25 de dezembro.
+- Inserir uma representação visual de registros históricos sendo escritos em um pergaminho.
+- Usar uma transição de passagem do tempo, como páginas de calendário voando.
+
+**CENA 4 — AS DUAS EXPLICAÇÕES (22–32s)**
+
+- Dividir a tela em duas partes.
+- Lado esquerdo: estudiosos antigos fazendo cálculos em pergaminhos, com números e símbolos.
+- Lado direito: uma celebração romana antiga, com pessoas reunidas e decoração festiva.
+- O personagem aparece no meio, olhando de um lado para o outro.
+- Sobre sua cabeça aparecem duas interrogações.
+- Não representar nenhuma das hipóteses como verdade definitiva.
+
+**CENA 5 — POR QUE ALGUNS NÃO COMEMORAM (32–41s)**
+
+- Mostrar uma família preparando a árvore de Natal.
+- Em seguida, mostrar outra família em um dia comum, sem decoração natalina.
+- O narrador explica a diferença de entendimento religioso.
+- A cena deve ser respeitosa, sem caricaturar ou ridicularizar qualquer religião.
+
+**CENA 6 — FECHAMENTO (41–45s)**
+
+- Retornar ao personagem inicial.
+- Ele segura um calendário e olha para o dia 25 de dezembro.
+- Aparece um carimbo escrito: “DATA NÃO CONFIRMADA”.
+- Ele olha para a câmera, dá de ombros e fala:
+  “Mas a comemoração está confirmada!”
+- Finalizar com um efeito sonoro cômico e corte rápido.
+
+### 3. DIREÇÃO VISUAL
+
+- Animação 2D cartoon profissional.
+- Personagens com expressões faciais exageradas e movimentos naturais.
+- Contornos bem definidos e cores vibrantes.
+- Cenários detalhados, mas sem excesso de elementos.
+- Movimentos de câmera frequentes, com aproximações, panorâmicas e cortes dinâmicos.
+- Transições fluidas entre presente e passado.
+- Não utilizar imagens estáticas com narração por cima.
+- Cada cena deve ter ação visual acontecendo enquanto a narração é executada.
+
+### 4. NARRAÇÃO E ÁUDIO
+
+- Voz masculina ou feminina jovem, descontraída e natural.
+- Ritmo dinâmico, com pausas estratégicas nas revelações.
+- Dar ênfase às expressões “não diz”, “século IV” e “não existe consenso”.
+- Música instrumental leve, curiosa e divertida.
+- Efeitos sonoros discretos para descobertas, transições e momentos cômicos.
+- A música nunca deve competir com a narração.
+
+### 5. LEGENDAS E TEXTOS NA TELA
+
+Destacar somente expressões importantes:
+
+- “JESUS NASCEU EM 25 DE DEZEMBRO?”
+- “A BÍBLIA NÃO INFORMA A DATA”
+- “SÉCULO IV”
+- “DUAS EXPLICAÇÕES HISTÓRICAS”
+- “NÃO EXISTE CONSENSO”
+- “DATA NÃO CONFIRMADA”
+
+Usar legendas grandes, de leitura rápida, com palavras-chave destacadas.
+
+### 6. REGRAS OBRIGATÓRIAS PARA O CLAUDE
+
+1. Produzir um vídeo animado completo, não uma apresentação de slides.
+2. Manter continuidade visual e consistência dos personagens.
+3. Sincronizar os movimentos dos personagens com a narração.
+4. Não inventar informações históricas ou religiosas.
+5. Não afirmar que o Natal foi comprovadamente copiado de uma festa pagã.
+6. Não afirmar que todos os evangélicos ou cristãos deixam de comemorar o Natal.
+7. Não ridicularizar religiões ou crenças.
+8. Garantir que todas as cenas tenham movimento e intenção narrativa.
+9. Respeitar a duração máxima de 45 segundos.
+10. Entregar um vídeo final com qualidade profissional, pronto para publicação em plataformas de vídeos curtos.
+
+**OBJETIVO FINAL:** fazer o espectador descobrir algo que provavelmente não sabia, manter sua atenção até o final e estimular comentários e compartilhamentos.

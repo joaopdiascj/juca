@@ -1,0 +1,11 @@
+<!doctype html><body style="margin:0;background:#9cc3e0"><canvas id="c" width="3600" height="2000"></canvas>
+<script type="module">
+import {drawActor, drawFx} from './cast.js';
+const C=document.getElementById('c').getContext('2d');
+const L=[{who:'merchant',expr:'smile',hold:{kind:'coin',k:0.6}},{who:'czar',expr:'stern',hold:{kind:'point',k:0.8}},{who:'noble',expr:'grin',hold:{kind:'bag',arg:1,k:0.3}},
+{who:'peasant',expr:'nervous',hold:{kind:'coin',arg:0.6,k:0.2}},{who:'fiscal',expr:'stern',hold:{kind:'scissors',arg:0.8,k:0.5}},{who:'crowd',v:2,expr:'shock',beardLen:0,stubble:true},
+{who:'crowd',v:1,expr:'laugh'},{who:'crowd',v:4,expr:'neutral',hold:{kind:'paper',k:0.3}},{who:'crowd',v:6,expr:'whistle',beardLen:1.5}];
+L.forEach((s,i)=>{const c=document.createElement('canvas');c.width=1200;c.height=2000;drawActor(c,s);C.drawImage(c,i*400,0,400,667);});
+['puff','burst','sparkle','coin','beardchunk','hmph'].forEach((k,i)=>{const c=document.createElement('canvas');c.width=1200;c.height=2000;drawFx(c,k,0.5);C.drawImage(c,i*400,800,400,667);});
+window.done=1;
+</script></body>
