@@ -1,0 +1,4 @@
+kit/web/toonbase.js: adaptado de toon.ts, de mromidev (licenca MIT).
+three.js (licenca MIT) e Playwright (licenca Apache 2.0): instalados pelo npm.
+kit/fonts/ArchivoBlack-Regular.ttf: Archivo Black (SIL Open Font License 1.1).
+Voz gratuita: kokoro-onnx (licenca MIT) e modelo Kokoro-82M (licenca Apache 2.0), baixados do GitHub.
